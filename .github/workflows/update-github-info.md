@@ -3,7 +3,9 @@ name: update-github-info
 description: Propose source-backed updates to Mona's GitHub Info page.
 intent: Keep Mona's GitHub Info page current with concise, practical guidance backed by official GitHub Blog and Changelog sources.
 
-on: daily
+on:
+  schedule: daily
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -59,7 +61,7 @@ Otherwise:
 2. Preserve its structure and existing useful content.
 3. Use the configured `create-pull-request` safe output to open a non-draft pull request.
 4. Give the pull request a concise summary title.
-5. Mention that the proposal is for Mona to review.
+5. Open a pull request for Mona to review.
 6. Include the source links.
 
 Never write directly to the default branch.
